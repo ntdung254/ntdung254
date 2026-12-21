@@ -1,0 +1,131 @@
+{
+  "username": "ntdung254",
+  "name": "NTD",
+  "role": "Cybersecurity Student",
+  "location": "Viet Nam",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "grid": 40,
+    "crop": {
+      "left": 264,
+      "top": 264,
+      "width": 1520,
+      "height": 1520
+    },
+    "fit": "contain",
+    "bgMode": "dark",
+    "threshold": 36,
+    "gamma": 0.82
+  },
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "SQL", "icon": "sql" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Burp Suite", "icon": "burpsuite" }
+  ],
+  "projects": [
+    {
+      "name": "ctf-web",
+      "url": "https://github.com/ntdung254/ctf-web",
+      "description": "CTF knowledge & web exploitation writeup vault.",
+      "language": "Python",
+      "tags": ["Web Exploitation", "CTF"]
+    },
+    {
+      "name": "Elemental_Card_War",
+      "url": "https://github.com/ntdung254/Elemental_Card_War",
+      "description": "Turn-based elemental card battle game with AI and LAN multiplayer.",
+      "language": "Python",
+      "tags": ["Pygame", "DSA", "Game"]
+    }
+  ],
+  "links": [],
+  "theme": {
+    "light": {
+      "card": "#F2F6FC",
+      "surface": "#E6EEF9",
+      "border": "#CDDCF0",
+      "text": "#0B1526",
+      "muted": "#4F6584",
+      "accent": "#1D63ED",
+      "accentText": "#FFFFFF",
+      "badgeBg": "#DCE8FA",
+      "badgeBorder": "#B8D0F5",
+      "levels": ["#E1EAF6", "#BBD4FA", "#6FA3F7", "#1D63ED", "#0B3A9E"],
+      "avatarShades": [
+        "#CBE0FD",
+        "#9BC1FA",
+        "#679DF7",
+        "#3678F2",
+        "#1D5CE0",
+        "#103FA8",
+        "#082468"
+      ],
+      "sweep": "#FFFFFF",
+      "sweepOpacity": 0.65,
+      "streakStroke": "#062568"
+    },
+    "dark": {
+      "card": "#0A101C",
+      "surface": "#101A2C",
+      "border": "#1D2C46",
+      "text": "#F2F6FC",
+      "muted": "#8DA3C4",
+      "accent": "#2B74F5",
+      "accentText": "#F2F6FC",
+      "badgeBg": "#122444",
+      "badgeBorder": "#214075",
+      "levels": ["#131E31", "#133166", "#184FA8", "#2B74F5", "#75B2FF"],
+      "avatarShades": [
+        "#0E244D",
+        "#143673",
+        "#1C4EA3",
+        "#2B70EB",
+        "#5896FA",
+        "#8EBCFD",
+        "#CBE2FF"
+      ],
+      "sweep": "#DBEAFE",
+      "sweepOpacity": 0.55,
+      "streakStroke": "#CFE5FF"
+    }
+  },
+  "languageColors": {
+    "light": {
+      "Python": "#2B6CB0",
+      "JavaScript": "#C99A00",
+      "TypeScript": "#2563EB",
+      "C++": "#D53F6B",
+      "C": "#4A5568",
+      "Go": "#0089AD",
+      "Rust": "#C05621",
+      "Shell": "#2F855A",
+      "Bash": "#2F855A",
+      "SQL": "#4338CA",
+      "HTML": "#D94F2B",
+      "CSS": "#5B46A8",
+      "Dockerfile": "#2C7A7B",
+      "Other": "#64748B"
+    },
+    "dark": {
+      "Python": "#4B8BBE",
+      "JavaScript": "#F5CE42",
+      "TypeScript": "#60A5FA",
+      "C++": "#F472B6",
+      "C": "#94A3B8",
+      "Go": "#22D3EE",
+      "Rust": "#F2A07B",
+      "Shell": "#4ADE80",
+      "Bash": "#4ADE80",
+      "SQL": "#818CF8",
+      "HTML": "#FB7152",
+      "CSS": "#A78BFA",
+      "Dockerfile": "#2DD4BF",
+      "Other": "#94A3B8"
+    }
+  }
+}
